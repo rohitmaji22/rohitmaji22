@@ -1,7 +1,7 @@
 ![logo]([[https://github.com/rohitmaji22/rohitmaji22/assets/105271259/5c380646-10e3-4b7a-b8d8-7e9ea995a41c.png](https://github.com/rohitmaji22/rohitmaji22/blob/main/welcome-gradient-banner_361591-1358%20(1).avif)](https://img.freepik.com/free-vector/welcome-gradient-banner_361591-1358.jpg))
 
 <h1 align="center">Hi 👋, I'm Rohit Maji</h1>
-<h3 align="center">A passionate software developer from India</h3>
+<h3 align="center">A passionate cybersecurity professional from India</h3>
 
 <img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=rohitmaji22&label=Profile%20views&color=0e75b6&style=flat" alt="rohitmaji22" /> </p>
