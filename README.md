@@ -65,7 +65,6 @@ Aspiring cybersecurity professional with a strong foundation in **network securi
 **Cybersecurity & Pentesting**
 
 ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-0f172a?style=flat-square&logo=portswigger&logoColor=ff6633)
-![Nessus](https://img.shields.io/badge/Nessus-0f172a?style=flat-square&logo=tenable&logoColor=24b3e3)
 ![Wireshark](https://img.shields.io/badge/Wireshark-0f172a?style=flat-square&logo=wireshark&logoColor=1679a7)
 ![Nmap](https://img.shields.io/badge/Nmap-0f172a?style=flat-square&logo=gnubash&logoColor=06b6d4)
 ![Metasploit](https://img.shields.io/badge/Metasploit-0f172a?style=flat-square&logo=metasploit&logoColor=2596be)
